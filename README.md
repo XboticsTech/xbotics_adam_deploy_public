@@ -1,5 +1,5 @@
 
-# 🛠️PND Adam Deploy SDK
+# 🛠️Xbotics Adam Deploy SDK
 
 ## Supported Robot Models
 
@@ -11,13 +11,13 @@
 | Adam SP       | TODO   | ✅          |                                 |
 | Adam Pro      | ✅      | ✅          |                                 |
 
-There are two ways to use PND Adam Deploy SDK: Build from source or use the docker.
+There are two ways to use Xbotics Adam Deploy SDK: Build from source or use the docker.
 
 ## ⚓Use the docker
 
 Download link:
 
-[pnd_adam_deploy_public_docker](https://pndwiki.oss-cn-beijing.aliyuncs.com/sdk_adlskjfas412838_sakjfhrjdsaljf_skfj3jskdjfd32-38439/Dockers-master.zip)
+[Xbotics Adam Deploy Docker image](https://pndwiki.oss-cn-beijing.aliyuncs.com/sdk_adlskjfas412838_sakjfhrjdsaljf_skfj3jskdjfd32-38439/Dockers-master.zip)
 
 ### Install docker
 
@@ -100,9 +100,9 @@ sudo docker exec -it ${docker id} bash
 
 ## 🏗️Build from source
 
-[pnd_adam_deploy_public](https://pndwiki.oss-cn-beijing.aliyuncs.com/sdk_adlskjfas412838_sakjfhrjdsaljf_skfj3jskdjfd32-38439/pnd_adam_deploy_public-1.4.0.tar.gz) It is the SDK developed for PND humanoid robot, and it is contain the sim2real/sim2sim experiment program of the robot.
+[Xbotics Adam Deploy SDK](https://pndwiki.oss-cn-beijing.aliyuncs.com/sdk_adlskjfas412838_sakjfhrjdsaljf_skfj3jskdjfd32-38439/pnd_adam_deploy_public-1.4.0.tar.gz) It is the SDK developed for Xbotics humanoid robot, and it is contain the sim2real/sim2sim experiment program of the robot.
 
-This article describes how to use pnd_adam_deploy_public for rapid development and application of PND humanoid robots.
+This article describes how to use xbotics_adam_deploy_public for rapid development and application of Xbotics humanoid robots.
 
 ### Environment
 
